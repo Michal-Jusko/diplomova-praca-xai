@@ -56,6 +56,10 @@ Súhrnné výsledky sú v `results/`:
 
 Natrénované modely a vysvetlenia pre jednotlivé texty nie sú súčasťou repozitára pre veľkosť a pretože obsahujú texty z datasetov. Datasety sú verejne dostupné na Hugging Face pod uvedenými identifikátormi.
 
+## Použitie nástrojov umelej inteligencie
+
+Pri tvorbe zdrojového kódu bol ako pomocný nástroj použitý AI asistent Claude (Anthropic); experiment spustil, výsledky overil a interpretoval autor.
+
 ## Autor
 
 Michal Jusko, Technická univerzita v Košiciach, 2026
