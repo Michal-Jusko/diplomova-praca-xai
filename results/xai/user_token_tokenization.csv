@@ -1,0 +1,7 @@
+model,text,n_tokens,tokens
+slovakbert,user,1,['Ġuser']
+slovakbert,user1234,3,"['Ġuser', '12', '34']"
+slovakbert,user98765,4,"['Ġuser', '98', '7', '65']"
+xlmr,user,1,['▁user']
+xlmr,user1234,2,"['▁user', '1234']"
+xlmr,user98765,3,"['▁user', '987', '65']"

@@ -1,0 +1,14 @@
+{
+ "toxicsk": {
+  "odds_ratio": NaN,
+  "fisher_p": 1.0,
+  "share_texts_with_user": 0.0,
+  "mean_mentions_if_present": 0.0
+ },
+ "hss": {
+  "odds_ratio": 0.8434009013730217,
+  "fisher_p": 4.927665315853478e-05,
+  "share_texts_with_user": 0.4749004673706076,
+  "mean_mentions_if_present": 1.0262438490978676
+ }
+}

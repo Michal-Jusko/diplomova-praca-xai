@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.safetensors
+*.bin
+*.tar
+*.zip
+k5/
+kaggle.json
+.env

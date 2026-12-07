@@ -1,0 +1,7 @@
+method,n,spearman_attr_vs_effect,top1_share,topk_share,mass_over_random,dataset,model
+ig,569,0.0963,0.3128,0.4728,1.2914,hss,slovakbert
+lime,569,0.5317,0.1933,0.3954,0.959,hss,slovakbert
+shap,569,0.487,0.2531,0.4745,1.125,hss,slovakbert
+ig,569,-0.0852,0.0738,0.1476,0.8642,hss,xlmr
+lime,569,0.6232,0.0861,0.1476,0.8033,hss,xlmr
+shap,569,0.3379,0.1494,0.2847,0.8604,hss,xlmr

@@ -1,0 +1,25 @@
+dataset,model,label,dĺžka,n,n_fail,share_fail
+hss,slovakbert,0,5–15,24,0,0.0
+hss,slovakbert,0,< 5,5,0,0.0
+hss,slovakbert,0,> 15,16,0,0.0
+hss,slovakbert,1,5–15,8,0,0.0
+hss,slovakbert,1,< 5,1,0,0.0
+hss,slovakbert,1,> 15,8,0,0.0
+hss,xlmr,0,5–15,24,0,0.0
+hss,xlmr,0,< 5,5,0,0.0
+hss,xlmr,0,> 15,16,0,0.0
+hss,xlmr,1,5–15,8,0,0.0
+hss,xlmr,1,< 5,1,0,0.0
+hss,xlmr,1,> 15,8,0,0.0
+toxicsk,slovakbert,0,5–15,17,0,0.0
+toxicsk,slovakbert,0,< 5,9,0,0.0
+toxicsk,slovakbert,0,> 15,6,0,0.0
+toxicsk,slovakbert,1,5–15,17,1,0.0588
+toxicsk,slovakbert,1,< 5,4,0,0.0
+toxicsk,slovakbert,1,> 15,7,2,0.2857
+toxicsk,xlmr,0,5–15,17,1,0.0588
+toxicsk,xlmr,0,< 5,9,0,0.0
+toxicsk,xlmr,0,> 15,6,0,0.0
+toxicsk,xlmr,1,5–15,17,0,0.0
+toxicsk,xlmr,1,< 5,4,0,0.0
+toxicsk,xlmr,1,> 15,7,0,0.0

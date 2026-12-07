@@ -1,0 +1,7 @@
+﻿skupina,n_texts,share,zmeny_podla_vysledku,spearman,jaccard@k
+všetky texty,199,1.0,,,
+seedy sa zhodujú (primárna analýza),179,0.8995,,,
+predikcia sa medzi seedmi mení,20,0.1005,"{'TP': 9, 'FP': 7, 'TN': 4}",,
+opisne – zhoda vysvetlení pri zmene predikcie (ig),20,,,0.4912,0.435
+opisne – zhoda vysvetlení pri zmene predikcie (lime),20,,,0.7808,0.6653
+opisne – zhoda vysvetlení pri zmene predikcie (shap),20,,,0.6949,0.5653

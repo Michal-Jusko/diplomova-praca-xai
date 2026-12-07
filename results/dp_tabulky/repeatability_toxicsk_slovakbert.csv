@@ -1,0 +1,3 @@
+﻿method,variant,n,spearman,spearman_ci,jaccard@k,jaccard@k_ci,rank_agreement@k,rank_agreement@k_ci,l2_change,l2_change_ci,rel_sd,rel_sd_ci
+lime,5 seedov,200,0.8205,[0.799; 0.840],0.7374,[0.701; 0.772],0.6231,[0.580; 0.663],0.1828,[0.157; 0.213],0.1912,[0.167; 0.219]
+shap,5 seedov,200,1.0,[1.000; 1.000],1.0,[1.000; 1.000],1.0,[1.000; 1.000],0.0,[0.000; 0.000],0.0,[0.000; 0.000]

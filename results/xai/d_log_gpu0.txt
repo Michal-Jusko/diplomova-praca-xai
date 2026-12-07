@@ -1,0 +1,89 @@
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2590.91it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   1%|          | 2/201 [00:00<00:21,  9.30it/s]Loading weights:  13%|█▎        | 26/201 [00:00<00:02, 67.92it/s]Loading weights:  18%|█▊        | 36/201 [00:00<00:03, 44.91it/s]Loading weights:  20%|██        | 41/201 [00:00<00:03, 44.03it/s]Loading weights:  23%|██▎       | 46/201 [00:01<00:05, 29.97it/s]Loading weights:  27%|██▋       | 54/201 [00:01<00:04, 36.44it/s]Loading weights:  29%|██▉       | 59/201 [00:01<00:05, 26.18it/s]Loading weights:  31%|███▏      | 63/201 [00:01<00:05, 27.18it/s]Loading weights:  33%|███▎      | 67/201 [00:01<00:04, 29.18it/s]Loading weights:  35%|███▌      | 71/201 [00:02<00:05, 24.38it/s]Loading weights:  37%|███▋      | 74/201 [00:02<00:05, 24.33it/s]Loading weights:  38%|███▊      | 77/201 [00:02<00:07, 16.17it/s]Loading weights:  44%|████▍     | 89/201 [00:02<00:04, 26.44it/s]Loading weights:  46%|████▋     | 93/201 [00:03<00:03, 27.34it/s]Loading weights:  48%|████▊     | 97/201 [00:03<00:04, 24.22it/s]Loading weights:  51%|█████     | 102/201 [00:03<00:05, 18.02it/s]Loading weights:  52%|█████▏    | 105/201 [00:03<00:05, 18.93it/s]Loading weights:  54%|█████▍    | 109/201 [00:04<00:04, 18.91it/s]Loading weights:  58%|█████▊    | 117/201 [00:04<00:03, 26.65it/s]Loading weights:  61%|██████    | 123/201 [00:04<00:03, 19.76it/s]Loading weights:  63%|██████▎   | 126/201 [00:04<00:03, 20.65it/s]Loading weights:  67%|██████▋   | 135/201 [00:04<00:02, 30.32it/s]Loading weights:  70%|██████▉   | 140/201 [00:05<00:02, 22.74it/s]Loading weights:  74%|███████▎  | 148/201 [00:05<00:01, 27.87it/s]Loading weights:  76%|███████▌  | 152/201 [00:05<00:01, 28.97it/s]Loading weights:  78%|███████▊  | 156/201 [00:06<00:02, 20.20it/s]Loading weights:  80%|███████▉  | 160/201 [00:06<00:01, 22.32it/s]Loading weights:  83%|████████▎ | 166/201 [00:06<00:01, 24.48it/s]Loading weights:  84%|████████▍ | 169/201 [00:06<00:01, 17.95it/s]Loading weights:  86%|████████▌ | 172/201 [00:06<00:01, 19.49it/s]Loading weights:  90%|█████████ | 181/201 [00:07<00:00, 25.31it/s]Loading weights:  92%|█████████▏| 184/201 [00:07<00:00, 21.01it/s]Loading weights:  94%|█████████▎| 188/201 [00:07<00:00, 23.29it/s]Loading weights:  97%|█████████▋| 195/201 [00:07<00:00, 31.69it/s]Loading weights: 100%|██████████| 201/201 [00:07<00:00, 26.64it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/201 [00:00<00:08, 24.07it/s]Loading weights:  11%|█▏        | 23/201 [00:00<00:03, 57.89it/s]Loading weights:  16%|█▌        | 32/201 [00:00<00:02, 65.98it/s]Loading weights:  20%|█▉        | 40/201 [00:01<00:06, 25.24it/s]Loading weights:  23%|██▎       | 46/201 [00:01<00:05, 28.81it/s]Loading weights:  25%|██▌       | 51/201 [00:01<00:06, 22.93it/s]Loading weights:  27%|██▋       | 55/201 [00:01<00:06, 22.81it/s]Loading weights:  29%|██▉       | 59/201 [00:02<00:06, 23.10it/s]Loading weights:  31%|███▏      | 63/201 [00:02<00:05, 25.27it/s]Loading weights:  33%|███▎      | 67/201 [00:02<00:08, 16.32it/s]Loading weights:  36%|███▋      | 73/201 [00:02<00:05, 21.79it/s]Loading weights:  41%|████▏     | 83/201 [00:02<00:03, 33.05it/s]Loading weights:  44%|████▍     | 88/201 [00:03<00:04, 24.83it/s]Loading weights:  46%|████▌     | 92/201 [00:03<00:04, 22.82it/s]Loading weights:  51%|█████     | 102/201 [00:03<00:03, 28.61it/s]Loading weights:  53%|█████▎    | 106/201 [00:04<00:04, 22.26it/s]Loading weights:  54%|█████▍    | 109/201 [00:04<00:03, 23.21it/s]Loading weights:  57%|█████▋    | 115/201 [00:04<00:03, 24.01it/s]Loading weights:  59%|█████▉    | 119/201 [00:04<00:03, 26.12it/s]Loading weights:  63%|██████▎   | 126/201 [00:04<00:02, 26.00it/s]Loading weights:  66%|██████▌   | 132/201 [00:04<00:02, 28.67it/s]Loading weights:  68%|██████▊   | 137/201 [00:05<00:02, 26.37it/s]Loading weights:  70%|██████▉   | 140/201 [00:05<00:03, 19.00it/s]Loading weights:  71%|███████   | 143/201 [00:05<00:02, 20.52it/s]Loading weights:  73%|███████▎  | 146/201 [00:05<00:03, 18.19it/s]Loading weights:  74%|███████▍  | 149/201 [00:05<00:02, 19.36it/s]Loading weights:  76%|███████▌  | 152/201 [00:06<00:02, 20.84it/s]Loading weights:  77%|███████▋  | 155/201 [00:06<00:02, 22.12it/s]Loading weights:  82%|████████▏ | 164/201 [00:06<00:01, 29.83it/s]Loading weights:  84%|████████▍ | 169/201 [00:06<00:00, 33.45it/s]Loading weights:  86%|████████▌ | 173/201 [00:06<00:01, 25.81it/s]Loading weights:  89%|████████▊ | 178/201 [00:07<00:00, 25.52it/s]Loading weights:  92%|█████████▏| 184/201 [00:07<00:00, 24.13it/s]Loading weights:  93%|█████████▎| 187/201 [00:07<00:00, 20.52it/s]Loading weights:  95%|█████████▍| 190/201 [00:07<00:00, 21.78it/s]Loading weights: 100%|██████████| 201/201 [00:07<00:00, 26.37it/s]
+XAI hss/xlmr: hotových 0, zostáva 1233 textov (z toho stabilita 199); IG baseline = mask
+  25/1233 textov, 4.7 min, odhad zvyšku 225.4 min
+  50/1233 textov, 9.7 min, odhad zvyšku 228.8 min
+  75/1233 textov, 12.6 min, odhad zvyšku 194.4 min
+  100/1233 textov, 15.6 min, odhad zvyšku 177.1 min
+  125/1233 textov, 19.2 min, odhad zvyšku 169.9 min
+  150/1233 textov, 23.0 min, odhad zvyšku 166.3 min
+  175/1233 textov, 26.0 min, odhad zvyšku 157.1 min
+  200/1233 textov, 29.2 min, odhad zvyšku 150.8 min
+  225/1233 textov, 36.5 min, odhad zvyšku 163.5 min
+  250/1233 textov, 41.0 min, odhad zvyšku 161.1 min
+  275/1233 textov, 45.8 min, odhad zvyšku 159.6 min
+  300/1233 textov, 48.6 min, odhad zvyšku 151.1 min
+  325/1233 textov, 51.0 min, odhad zvyšku 142.5 min
+  350/1233 textov, 58.4 min, odhad zvyšku 147.2 min
+  375/1233 textov, 62.6 min, odhad zvyšku 143.3 min
+  400/1233 textov, 65.3 min, odhad zvyšku 136.1 min
+  425/1233 textov, 67.9 min, odhad zvyšku 129.1 min
+  450/1233 textov, 70.4 min, odhad zvyšku 122.6 min
+  475/1233 textov, 74.8 min, odhad zvyšku 119.4 min
+  500/1233 textov, 78.1 min, odhad zvyšku 114.4 min
+  525/1233 textov, 81.9 min, odhad zvyšku 110.5 min
+  550/1233 textov, 83.6 min, odhad zvyšku 103.9 min
+  575/1233 textov, 87.3 min, odhad zvyšku 100.0 min
+  600/1233 textov, 89.4 min, odhad zvyšku 94.3 min
+  625/1233 textov, 91.7 min, odhad zvyšku 89.2 min
+  650/1233 textov, 94.0 min, odhad zvyšku 84.3 min
+  675/1233 textov, 96.5 min, odhad zvyšku 79.8 min
+  700/1233 textov, 97.8 min, odhad zvyšku 74.4 min
+  725/1233 textov, 100.5 min, odhad zvyšku 70.4 min
+  750/1233 textov, 103.9 min, odhad zvyšku 66.9 min
+  775/1233 textov, 106.8 min, odhad zvyšku 63.1 min
+  800/1233 textov, 110.8 min, odhad zvyšku 59.9 min
+  825/1233 textov, 113.0 min, odhad zvyšku 55.9 min
+  850/1233 textov, 116.1 min, odhad zvyšku 52.3 min
+  875/1233 textov, 120.4 min, odhad zvyšku 49.2 min
+  900/1233 textov, 123.1 min, odhad zvyšku 45.5 min
+  925/1233 textov, 126.5 min, odhad zvyšku 42.1 min
+  950/1233 textov, 130.1 min, odhad zvyšku 38.7 min
+  975/1233 textov, 132.7 min, odhad zvyšku 35.1 min
+  1000/1233 textov, 135.3 min, odhad zvyšku 31.5 min
+  1025/1233 textov, 139.0 min, odhad zvyšku 28.2 min
+  1050/1233 textov, 142.5 min, odhad zvyšku 24.8 min
+  1075/1233 textov, 145.5 min, odhad zvyšku 21.4 min
+  1100/1233 textov, 147.9 min, odhad zvyšku 17.9 min
+  1125/1233 textov, 153.1 min, odhad zvyšku 14.7 min
+  1150/1233 textov, 158.2 min, odhad zvyšku 11.4 min
+  1175/1233 textov, 160.5 min, odhad zvyšku 7.9 min
+  1200/1233 textov, 167.8 min, odhad zvyšku 4.6 min
+  1225/1233 textov, 172.4 min, odhad zvyšku 1.1 min
+  1233/1233 textov, 173.7 min, odhad zvyšku 0.0 min
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2686.27it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   1%|▏         | 3/201 [00:00<00:16, 11.75it/s]Loading weights:   6%|▌         | 12/201 [00:00<00:05, 34.38it/s]Loading weights:   8%|▊         | 17/201 [00:00<00:08, 22.12it/s]Loading weights:  15%|█▍        | 30/201 [00:01<00:05, 31.30it/s]Loading weights:  28%|██▊       | 57/201 [00:01<00:02, 69.86it/s]Loading weights:  34%|███▍      | 68/201 [00:02<00:04, 32.13it/s]Loading weights:  38%|███▊      | 76/201 [00:02<00:05, 20.93it/s]Loading weights:  41%|████      | 82/201 [00:03<00:06, 19.32it/s]Loading weights:  43%|████▎     | 87/201 [00:03<00:07, 14.63it/s]Loading weights:  45%|████▌     | 91/201 [00:04<00:07, 15.21it/s]Loading weights:  47%|████▋     | 94/201 [00:04<00:09, 10.86it/s]Loading weights:  48%|████▊     | 96/201 [00:05<00:09, 10.69it/s]Loading weights:  49%|████▉     | 98/201 [00:05<00:09, 11.06it/s]Loading weights:  50%|████▉     | 100/201 [00:05<00:10,  9.69it/s]Loading weights:  52%|█████▏    | 104/201 [00:05<00:08, 10.89it/s]Loading weights:  53%|█████▎    | 107/201 [00:06<00:07, 12.14it/s]Loading weights:  59%|█████▊    | 118/201 [00:06<00:04, 19.47it/s]Loading weights:  60%|██████    | 121/201 [00:06<00:05, 14.81it/s]Loading weights:  61%|██████    | 123/201 [00:07<00:08,  9.65it/s]Loading weights:  63%|██████▎   | 127/201 [00:07<00:06, 11.68it/s]Loading weights:  67%|██████▋   | 134/201 [00:08<00:05, 12.11it/s]Loading weights:  69%|██████▊   | 138/201 [00:08<00:04, 14.00it/s]Loading weights:  70%|███████   | 141/201 [00:08<00:04, 14.38it/s]Loading weights:  71%|███████   | 143/201 [00:08<00:04, 12.15it/s]Loading weights:  72%|███████▏  | 145/201 [00:09<00:05, 10.21it/s]Loading weights:  73%|███████▎  | 147/201 [00:09<00:05, 10.41it/s]Loading weights:  74%|███████▍  | 149/201 [00:09<00:04, 11.28it/s]Loading weights:  75%|███████▌  | 151/201 [00:09<00:04, 10.92it/s]Loading weights:  83%|████████▎ | 166/201 [00:09<00:01, 31.66it/s]Loading weights:  85%|████████▍ | 170/201 [00:10<00:01, 16.24it/s]Loading weights:  86%|████████▌ | 173/201 [00:10<00:01, 15.18it/s]Loading weights:  88%|████████▊ | 176/201 [00:11<00:02, 11.35it/s]Loading weights:  89%|████████▊ | 178/201 [00:11<00:02,  9.58it/s]Loading weights: 100%|██████████| 201/201 [00:11<00:00, 17.30it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   1%|          | 2/201 [00:00<00:21,  9.17it/s]Loading weights:   7%|▋         | 14/201 [00:00<00:06, 27.03it/s]Loading weights:  11%|█         | 22/201 [00:00<00:06, 26.29it/s]Loading weights:  19%|█▉        | 38/201 [00:00<00:03, 49.18it/s]Loading weights:  23%|██▎       | 46/201 [00:01<00:05, 30.34it/s]Loading weights:  26%|██▌       | 52/201 [00:02<00:11, 13.22it/s]Loading weights:  28%|██▊       | 56/201 [00:03<00:11, 12.64it/s]Loading weights:  29%|██▉       | 59/201 [00:03<00:10, 13.85it/s]Loading weights:  31%|███       | 62/201 [00:03<00:09, 15.38it/s]Loading weights:  32%|███▏      | 65/201 [00:03<00:08, 16.29it/s]Loading weights:  35%|███▌      | 71/201 [00:03<00:06, 19.21it/s]Loading weights:  37%|███▋      | 74/201 [00:04<00:08, 14.14it/s]Loading weights:  38%|███▊      | 77/201 [00:04<00:07, 15.77it/s]Loading weights:  40%|███▉      | 80/201 [00:04<00:07, 16.12it/s]Loading weights:  45%|████▍     | 90/201 [00:04<00:04, 24.90it/s]Loading weights:  46%|████▋     | 93/201 [00:04<00:05, 20.06it/s]Loading weights:  48%|████▊     | 97/201 [00:05<00:06, 16.87it/s]Loading weights:  51%|█████     | 102/201 [00:05<00:04, 20.84it/s]Loading weights:  53%|█████▎    | 106/201 [00:05<00:04, 21.56it/s]Loading weights:  56%|█████▌    | 112/201 [00:05<00:03, 27.25it/s]Loading weights:  58%|█████▊    | 116/201 [00:05<00:03, 25.32it/s]Loading weights:  59%|█████▉    | 119/201 [00:06<00:03, 24.28it/s]Loading weights:  61%|██████    | 122/201 [00:06<00:04, 19.04it/s]Loading weights:  63%|██████▎   | 126/201 [00:06<00:04, 16.54it/s]Loading weights:  64%|██████▍   | 129/201 [00:06<00:04, 17.98it/s]Loading weights:  66%|██████▌   | 132/201 [00:07<00:04, 15.19it/s]Loading weights:  67%|██████▋   | 135/201 [00:07<00:03, 16.93it/s]Loading weights:  68%|██████▊   | 137/201 [00:07<00:05, 12.13it/s]Loading weights:  70%|██████▉   | 140/201 [00:07<00:04, 12.28it/s]Loading weights:  73%|███████▎  | 146/201 [00:07<00:03, 16.02it/s]Loading weights:  74%|███████▎  | 148/201 [00:08<00:03, 16.27it/s]Loading weights:  75%|███████▍  | 150/201 [00:08<00:03, 14.23it/s]Loading weights:  76%|███████▌  | 152/201 [00:08<00:03, 14.45it/s]Loading weights:  77%|███████▋  | 155/201 [00:08<00:02, 17.17it/s]Loading weights: 100%|██████████| 201/201 [00:08<00:00, 23.58it/s]
+XAI toxicsk/slovakbert: hotových 0, zostáva 740 textov (z toho stabilita 200); IG baseline = mask
+  25/740 textov, 2.6 min, odhad zvyšku 73.4 min
+  50/740 textov, 6.0 min, odhad zvyšku 82.4 min
+  75/740 textov, 9.5 min, odhad zvyšku 84.0 min
+  100/740 textov, 15.9 min, odhad zvyšku 101.7 min
+  125/740 textov, 19.6 min, odhad zvyšku 96.5 min
+  150/740 textov, 22.4 min, odhad zvyšku 88.3 min
+  175/740 textov, 25.6 min, odhad zvyšku 82.6 min
+  200/740 textov, 28.4 min, odhad zvyšku 76.8 min
+  225/740 textov, 30.5 min, odhad zvyšku 69.8 min
+  250/740 textov, 34.9 min, odhad zvyšku 68.3 min
+  275/740 textov, 40.6 min, odhad zvyšku 68.7 min
+  300/740 textov, 44.4 min, odhad zvyšku 65.1 min
+  325/740 textov, 48.5 min, odhad zvyšku 61.9 min
+  350/740 textov, 51.3 min, odhad zvyšku 57.2 min
+  375/740 textov, 55.7 min, odhad zvyšku 54.2 min
+  400/740 textov, 59.5 min, odhad zvyšku 50.6 min
+  425/740 textov, 61.5 min, odhad zvyšku 45.6 min
+  450/740 textov, 63.8 min, odhad zvyšku 41.1 min
+  475/740 textov, 67.3 min, odhad zvyšku 37.6 min
+  500/740 textov, 72.4 min, odhad zvyšku 34.8 min
+  525/740 textov, 75.5 min, odhad zvyšku 30.9 min
+  550/740 textov, 79.8 min, odhad zvyšku 27.6 min
+  575/740 textov, 83.8 min, odhad zvyšku 24.0 min
+  600/740 textov, 88.7 min, odhad zvyšku 20.7 min
+  625/740 textov, 91.3 min, odhad zvyšku 16.8 min
+  650/740 textov, 94.9 min, odhad zvyšku 13.1 min
+  675/740 textov, 97.3 min, odhad zvyšku 9.4 min
+  700/740 textov, 101.2 min, odhad zvyšku 5.8 min
+  725/740 textov, 104.2 min, odhad zvyšku 2.2 min
+  740/740 textov, 107.5 min, odhad zvyšku 0.0 min
+PROCES HOTOVÝ

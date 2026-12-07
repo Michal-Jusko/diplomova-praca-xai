@@ -1,0 +1,4 @@
+﻿perturbation,n,flip_rate,delta_p_mean
+case,200,0.02,0.0191
+diacritics,159,0.0252,0.0232
+typo,197,0.0558,0.0621

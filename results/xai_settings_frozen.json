@@ -1,0 +1,96 @@
+{
+ "overrides": {
+  "lime_num_samples": 1000,
+  "shap_max_evals": 500,
+  "ig_n_steps": 300,
+  "ig_steps_escalation": [
+   1200,
+   4800
+  ],
+  "ig_steps_check": 1200
+ },
+ "ig_baseline": "mask",
+ "ig_baseline_sensitivity": [
+  "zero",
+  "pad"
+ ],
+ "rules": {
+  "budget_min_gain": 0.02,
+  "budget_grid_factors": [
+   1,
+   2,
+   4
+  ],
+  "budget_ref_factor": 8,
+  "ig_steps_grid": [
+   50,
+   100,
+   200,
+   300
+  ],
+  "ig_min_ok_share": 0.95,
+  "ig_completeness_tol": 0.05
+ },
+ "budget_rule_reached": {
+  "lime": true,
+  "shap": true
+ },
+ "ig_rule_reached": true,
+ "mask_baseline_check": [
+  {
+   "dataset": "hss",
+   "model": "slovakbert",
+   "n": 62,
+   "mean_p1_baseline": 0.0591,
+   "sd": 0.011,
+   "min": 0.0503,
+   "max": 0.1319,
+   "share_extreme": 0.9839,
+   "share_baseline_pred_toxic": 0.0
+  },
+  {
+   "dataset": "hss",
+   "model": "xlmr",
+   "n": 62,
+   "mean_p1_baseline": 0.0944,
+   "sd": 0.039,
+   "min": 0.0452,
+   "max": 0.1779,
+   "share_extreme": 0.5484,
+   "share_baseline_pred_toxic": 0.0
+  },
+  {
+   "dataset": "toxicsk",
+   "model": "slovakbert",
+   "n": 60,
+   "mean_p1_baseline": 0.0033,
+   "sd": 0.0013,
+   "min": 0.001,
+   "max": 0.0046,
+   "share_extreme": 1.0,
+   "share_baseline_pred_toxic": 0.0
+  },
+  {
+   "dataset": "toxicsk",
+   "model": "xlmr",
+   "n": 60,
+   "mean_p1_baseline": 0.0625,
+   "sd": 0.0688,
+   "min": 0.0132,
+   "max": 0.4591,
+   "share_extreme": 0.9333,
+   "share_baseline_pred_toxic": 0.0
+  }
+ ],
+ "manual_overrides": {
+  "ig_steps_escalation": [
+   1200,
+   4800
+  ],
+  "ig_steps_check": 1200
+ },
+ "effective_batch_size": 16,
+ "frozen_utc": "2026-12-01T13:19:48Z",
+ "basis": "pilot v2 na validation (PILOT2_ROOT); test pre XAI e\u0161te nebol otvoren\u00fd",
+ "sha256": "a9d855e88a2c75fb"
+}

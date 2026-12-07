@@ -1,0 +1,12 @@
+transformers==5.20.2
+shap==0.54.1
+captum==0.9.0
+lime==0.2.0.1
+datasets
+torch
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+huggingface_hub
